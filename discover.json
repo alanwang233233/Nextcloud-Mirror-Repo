@@ -9,8 +9,8 @@
 			"content": {
 				"en": {
 					"src": [
-						{ "src": "https://gh.llkk.cc/https://github.com/nextcloud/screenshots/raw/69d23ccd05492f73e9f9824020c72df91e5c7bc0/nextcloud-hub-intro.webm", "mime": "video/webm"},
-						{ "src": "https://gh.llkk.cc/https://github.com/nextcloud/screenshots/raw/69d23ccd05492f73e9f9824020c72df91e5c7bc0/nextcloud-hub-intro.mp4", "mime": "video/mp4"}
+						{ "src": "https://github.mk/https://github.com/nextcloud/screenshots/raw/69d23ccd05492f73e9f9824020c72df91e5c7bc0/nextcloud-hub-intro.webm", "mime": "video/webm"},
+						{ "src": "https://github.mk/https://github.com/nextcloud/screenshots/raw/69d23ccd05492f73e9f9824020c72df91e5c7bc0/nextcloud-hub-intro.mp4", "mime": "video/mp4"}
 					],
 					"alt": "Welcome to Nextcloud Hub",
 					"link": "https://nextcloud.com/blog/"

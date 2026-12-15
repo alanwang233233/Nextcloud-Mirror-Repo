@@ -6,6 +6,7 @@
 ## 提醒
 
 由于文件地址修改，本仓库在2025.10至2025.12无法正常使用，现已修复
+由于 gh.llkk.cc 服务异常，镜像地址已切换为 github.mk，请使用更新后的地址。
 
 ## 简介
 
@@ -18,7 +19,7 @@
    - 打开 Nextcloud 的 `config.php` 文件。
    - 在文件的倒数第二行添加以下内容：
      ```php
-     'appstoreurl' => 'https://gh.llkk.cc/https://github.com/alanwang233233/Nextcloud-Mirror-Repo/raw/refs/heads/main/',
+     'appstoreurl' => 'https://github.mk/https://github.com/alanwang233233/Nextcloud-Mirror-Repo/raw/refs/heads/main/',
      ```
      或者：
      ```php

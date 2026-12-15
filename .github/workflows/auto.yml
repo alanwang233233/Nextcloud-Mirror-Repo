@@ -35,9 +35,9 @@ jobs:
 
     - name: Replace github.com with github mirror in the JSON file
       run: |
-        cat apps_ori.json | sed 's|github\.com|gh.llkk.cc/https://github.com|g' > apps.json
-        cat discover_ori.json | sed 's|github\.com|gh.llkk.cc/https://github.com|g' > discover.json
-        cat appapi_apps_ori.json | sed 's|github\.com|gh.llkk.cc/https://github.com|g' > appapi_apps.json
+        cat apps_ori.json | sed 's|github\.com|github.mk/https://github.com|g' > apps.json
+        cat discover_ori.json | sed 's|github\.com|github.mk/https://github.com|g' > discover.json
+        cat appapi_apps_ori.json | sed 's|github\.com|github.mk/https://github.com|g' > appapi_apps.json
 
     - name: Commit changes and push to repository
       env:
